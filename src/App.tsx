@@ -6,8 +6,13 @@ function App() {
 
   return (
     <>
-      <section id="center">
-      
+      <section 
+        id="center"
+        style={{
+          backgroundColor: count > 10 ? '#c8f0d8' : 'var(--bg)',
+          transition: 'background-color 0.3s ease'
+        }}
+      >
         <div>
           <h1>Comece agora</h1>
           <p>
